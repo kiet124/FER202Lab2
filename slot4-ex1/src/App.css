@@ -1,0 +1,13 @@
+body {
+  background-color: #f8f9fa;
+}
+
+.carousel img {
+  height: 450px;
+  object-fit: cover;
+}
+
+.pizza-card img {
+  height: 200px;
+  object-fit: cover;
+}
