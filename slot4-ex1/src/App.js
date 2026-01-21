@@ -1,25 +1,29 @@
-import 'bootstrap/dist/css/bootstrap.min.css';
-import HeroCarousel from './components/HeroCarousel';
-import PizzaList from './components/PizzaList';
-import Footer from './components/Footer';
+import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import About from "./pages/About";
+import Contact from "./pages/Contact";
+import PizzaList from "./components/PizzaList";
+import NavbarSearch from "./components/NavbarSearch";
+import Footer from "./components/Footer";
 
 function App() {
   return (
-    <>
-      <HeroCarousel />
+    <Router>
+      <NavbarSearch />
 
-      <div className="container">
-        <PizzaList />
-      </div>
+      <Routes>
+        <Route path="/" element={<PizzaList />} />
+        <Route path="/about" element={<About />} />
+        <Route path="/contact" element={<Contact />} />
+      </Routes>
 
       <Footer
         myProfile={{
-          avatar: '/images/ltb.jpg',
-          name: 'Tra LTB',
-          email: 'traltb@fe.edu.vn',
+          avatar: "/images/itb.jpg",
+          name: "Tra Lib",
+          email: "tralib@fe.edu.vn",
         }}
       />
-    </>
+    </Router>
   );
 }
 
